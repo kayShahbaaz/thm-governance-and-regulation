@@ -341,5 +341,4 @@ This room covered a lot of ground. Here is a quick recap of what you should take
 One thing I keep coming back to — 100% security is not a realistic goal. The threat landscape keeps evolving. What matters is having a proactive, structured approach that continuously improves. The frameworks and regulations covered here are the foundation of that.
 
 ---
-
 _@kayShahbaaz (kayn0x)_
